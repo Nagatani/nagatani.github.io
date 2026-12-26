@@ -166,6 +166,52 @@ Godox C100は、日常的にも持ち歩くようになりました。
     - R11Cという型番であれば同じアプリで接続できそうではあります。
 
 
+### 5. コーヒー用器具
+
+#### 買ったもの
+
+1. エアロプレスのパクリ商品（リンクは省略）
+
+以下のは正規品です。私が買ったものではありませんがパクリ商品はオススメできないのでこちらで勘弁してください。
+
+<div class="amazon-card" style="display:flex;align-items:center;gap:16px;border:1px solid #ddd;padding:12px;border-radius:8px;max-width:600px;">
+  <a href="https://www.amazon.co.jp/dp/B0C13M12JY" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;">
+    <img src="https://m.media-amazon.com/images/I/51bibnwkSNL._AC_AIweblab1392912,T4_SF974,1758_PQ60_.jpg?aicid=detailPage-mediaBlock" alt="【国内正規品】 エアロプレス (AeroPress) 本体 エアロプレスオリジナル コーヒーメーカー フィルター付 フレンチプレス エスプレッソ アイスコーヒー 割れない 圧力抽出" style="width:120px;height:auto;object-fit:contain;">
+  </a>
+  <div>
+    <a href="https://www.amazon.co.jp/dp/B0C13M12JY" target="_blank" rel="noopener noreferrer" style="font-weight:bold;text-decoration:none;color:#333;">【国内正規品】 エアロプレス (AeroPress) 本体 エアロプレスオリジナル コーヒーメーカー フィルター付 フレンチプレス エスプレッソ アイスコーヒー 割れない 圧力抽出</a>
+  </div>
+</div>
+
+2. 滴下式水出しコーヒー器具
+
+<div class="amazon-card" style="display:flex;align-items:center;gap:16px;border:1px solid #ddd;padding:12px;border-radius:8px;max-width:600px;">
+  <a href="https://www.amazon.co.jp/dp/B0CMGS1QPW" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;">
+    <img src="https://m.media-amazon.com/images/I/416hrYoN60L._AC_AIweblab1392912,T4_SF488,1528_PQ60_.jpg?aicid=detailPage-mediaBlock" alt="ウォータードリッパー コーヒーサーバー 水出しコーヒーポット 冷萃コーヒーポット アイスドリップコーヒーメーカー ハンドドリップポット アイスドリップポット エスプレッソ手作り (鉄枠800ml)" style="width:120px;height:auto;object-fit:contain;">
+  </a>
+  <div>
+    <a href="https://www.amazon.co.jp/dp/B0CMGS1QPW" target="_blank" rel="noopener noreferrer" style="font-weight:bold;text-decoration:none;color:#333;">ウォータードリッパー コーヒーサーバー 水出しコーヒーポット 冷萃コーヒーポット アイスドリップコーヒーメーカー ハンドドリップポット アイスドリップポット エスプレッソ手作り (鉄枠800ml)</a>
+  </div>
+</div>
+
+#### 購入理由
+
+1. エアロプレスは、正規品が思った以上に高いので、お試しでパクリ製品を中国から購入してお試しです。
+2. どこかの喫茶店で出してもらったアイスコーヒーが、滴下式の水出しでやっていて、大変気に入ってしまったので、自分でもやりたい！　ってなりました。
+
+#### よかった点
+
+エアロプレスは、そもそも本物ではないし、法的にどうなんやろ……。　と思いながら使っていますが、普通に安定した抽出ができるので大変良いです。  
+いつまでもパクリ商品を使うわけにもいかないという心理状態なので、そのうち正規品をちゃんと買います。
+
+水出しコーヒー、簡単に作ろうと思ったら、荒めに挽いたコーヒー豆を不織布のお茶パックを2重にして、水入れて冷蔵庫で数時間置くのが手軽です。  
+滴下式と、お茶パック、どちらも美味しいコーヒーになるのですが、お茶パックと比べて滴下式は明らかにすっきりと飲みやすく感じます。  
+氷を入れた状態で、氷を溶かしながら抽出するのは、見た目的にも大変良いです。  
+夏の楽しみが増えました。
+
+ただ、私が買った滴下式のコーヒー器具にはちょっと不満があります。  
+たまに抽出されたコーヒーが下に降りず、溢れてしまうことがまれに起きます。豆の挽き具合や、滴下スピードなどが影響していると思いますが、気をつけていてもたまに起こるので困っています。
+
 ----
 
 
@@ -242,3 +288,16 @@ Amazonで売ってないので画像なし
 
 今年はそもそもあんまり買い物していないなーという1年でした。
 
+最近では、AIにこの商品どう？　みたいな聞き方をしていたりするので、失敗が少なくなってきているかもしれません。
+
+家のセルフリフォームもかなり落ち着いたので、来年はあんまりDIY用の工具や機械は増えなさそうという予想です。
+
+ただし、趣味が増えるのは抑えられません。  
+今狙っているのは陶芸道具一式です。電動ろくろ、電気釜など、でかい出費になるやも？
+
+
+増え続ける趣味を支えるために、がんばって稼がないといかんね。
+
+ということで今年の締めくくりとしましょう。
+
+ではでは
