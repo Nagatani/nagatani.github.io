@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Keep the SHA-pinned actions up to date
+  # (npm security updates are enabled in the repository settings)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns:
+          - "*"
