@@ -7,6 +7,8 @@ import { defineConfig } from 'astro/config';
 
 import rehypeExternalLinks from 'rehype-external-links';
 
+import fixJpegHeader from './integrations/fix-jpeg-header.mjs';
+
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://nagatani.github.io',
@@ -24,6 +26,7 @@ export default defineConfig({
 		}),
 	},
 	integrations: [
+		fixJpegHeader(),
 		mdx(),
 		sitemap(),
 	],
